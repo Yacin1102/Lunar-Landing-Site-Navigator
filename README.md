@@ -1,5 +1,5 @@
-# We should definetly review and fix this vibecoded blackbox.
-# We used AI heavily due to the Deadline restriction, now either fix this or rebuild in another repo
+> We should definetly review and fix this vibecoded blackbox.
+> We used AI heavily due to the Deadline restriction, now either fix this or rebuild in another repo
 # Lunar Landing Site Navigator
 
 A web app that shows, for any site and date in the Moon's south polar region, whether sunlight reaches the site and the Earth is visible, for how long, and what that means for power and communications.
